@@ -1,2 +1,1 @@
-K2DRIFTNET_CODE
-all code will released while be accepted
+The main function has been uploaded. All code for K2DRIFTNET will be released when the paper is accepted.
